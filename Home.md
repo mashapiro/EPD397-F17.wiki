@@ -5,6 +5,6 @@
 ## [[Assignments]]
 
 ## Appendices
-* [[Comm B requirements]]
+* [[Comm B|Comm B requirements]]
 * [[Citation guidelines]]
 * [[Grammar and style]]
