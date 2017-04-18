@@ -1,4 +1,3 @@
-# Policies
 I’ve designed these rules to make this class orderly, fair, flexible, and realistic. 
 
 ## Contact me early and often
