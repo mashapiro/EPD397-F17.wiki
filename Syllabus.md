@@ -1,5 +1,3 @@
-# Syllabus 
-
 ## [[Policies]]
 
 ## [[Assignments]]
