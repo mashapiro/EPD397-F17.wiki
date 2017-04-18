@@ -1,12 +1,12 @@
 Assignments
-Assignments are scored out of 100 points, as is your course grade. I use the standard UW–Madison grading scale—
-A: 93–100
-AB: 88–92
-B: 83–87
-BC: 78–82
-C: 70–77
-D: 60–69
-F: 0–59
+Assignments are scored out of 100 points, as is your course grade. I use the standard UW–Madison grading scale:
+* A: 93–100
+* AB: 88–92
+* B: 83–87
+* BC: 78–82
+* C: 70–77
+* D: 60–69
+* F: 0–59
 
 Assignment weights for this class are shown in Figure 2:
 
