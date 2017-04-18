@@ -1,4 +1,4 @@
-Assignments
+# Grading
 Assignments are scored out of 100 points, as is your course grade. I use the standard UW–Madison grading scale:
 * A: 93–100
 * AB: 88–92
@@ -8,9 +8,10 @@ Assignments are scored out of 100 points, as is your course grade. I use the sta
 * D: 60–69
 * F: 0–59
 
-Assignment weights for this class are shown in Figure 2:
+Here is an overview of assignments and their weights:
 
-Figure 2. How points are distributed in EPD 397. The “smaller assignments” category includes classroom participation, your résumé and cover letter, quizzes, and other short assignments. Note that assignments within categories are often weighted differently—for example, your peer feedback on a short assignment will play a less significant role in your overall peer feedback grade than will your feedback on a major assignment.
+Assignment | Synopsis | Length | Date | Weight
+Report | Summary | ~3,000 words | May 5 | 30%
 
 Although I make a significant effort to persuade Moodle’s gradebook to reflect the weights listed above, this is often a battle I lose. Your final grade will be calculated in Excel, using those weights.
 
