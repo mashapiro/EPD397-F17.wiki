@@ -1,5 +1,3 @@
-# Appendix 2: Citation guidelines
-
 ## Engineering writers adhere to citation standards
 
 ## Use a citation manager
