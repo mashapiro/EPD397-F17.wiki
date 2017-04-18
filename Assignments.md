@@ -11,6 +11,7 @@ Assignments are scored out of 100 points, as is your course grade. I use the sta
 Here is an overview of assignments and their weights:
 
 Assignment | Synopsis | Length | Date | Weight
+______ | ______ | ______ | ______ | ______ 
 Report | Summary | ~3,000 words | May 5 | 30%
 
 Although I make a significant effort to persuade Moodle’s gradebook to reflect the weights listed above, this is often a battle I lose. Your final grade will be calculated in Excel, using those weights.
