@@ -19,7 +19,8 @@ Here are all of the requirements for your research question:
 * It requires explanation and description: you will need to make a subtle concept clear to an audience of non-specialists.
 * It asks a question sufficiently subtle to merit two months of your time, your audience’s attention for multiple presentations, and at least 3,000 words in your longest document.
 
-Here are examples of some of the questions students have asked in the past:
+## Example research questions
+Here are some of the questions that led students to develop successful communication projects in past semesters:
 
 * The EU outlaws carrageenan in infant formula but the FDA doesn’t. According to a meta-analysis of recent, high-quality research, who is right?
 * In 2015, Homeland Security agents got 67 guns and explosives past TSA at major airports. How significant a role did fatigue and prevalence error play in this failure, and what design strategies could mitigate these factors?
