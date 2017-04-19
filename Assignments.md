@@ -14,48 +14,55 @@ Assignment | Synopsis | Length | Date | Weight
 ----- | ----- | ----- | ----- | ----- 
 Report | Summary | ~3,000 words | May 5 | 30%
 
-Although I make a significant effort to persuade Moodle’s gradebook to reflect the weights listed above, this is often a battle I lose. Your final grade will be calculated in Excel, using those weights.
+I fight to align Moodle’s gradebook with the weights listed above, but this a battle I often lose. Your final grade will be calculated in Excel, using those weights.
 
-Rubrics
-Writing courses are in a different grading universe than quantitative skills classes. One of my jobs as an instructor is to give you the clearest sense I can of what I am looking for in your graded work. To this end, I make heavy use of rubrics that list the grading criteria for that assignment and the number of points attached to each criterion. You can find these rubrics posted for each Moodle assignment.
+# Rubrics
+Writing courses inhabit a different grading universe than quantitative skills courses. To give you a clear, consistent, and fair guide to what I value in your work I adhere to quantitative rubrics. 
 
-These rubrics are quantitative. In all rubrics, some sections are more more significant than others. For example, it is much more important to have credible sources in your report than to have flawless formatting and spelling.
+Each rubric sums to 100 points, with each section or characteristic of the assignment having a weight. For example, credible sourcing is worth 10% of your report grade, compared to only 5% for formatting and spelling.
 
-Within each item in a rubric, your score will depend on how closely your work tracks with expectations for an upper-division engineering student. In general, here are the quantitative values associated with each weight—
-Missing or inadequate: 0%
-Poor: 50%
-Below expectations: 75%
-Meets expectations: 85%
-Exceeds expectations: 95%
-Excellent: 100%
+For each line item, scores depend on how closely you meet our expectations for upper-division engineering work. My calibration for what I expect emerges from my 13+ years as a writing instructor in which I have graded or tutored ~9,000 papers. Because this is a writing-centered course aimed at pre-professionals, I expect a high level of polish from your work.
 
-Because this scoring system depends on your understanding of my expectations, we will spend a significant amount of class time in the lead-up to major assignments reviewing examples so that you are able to develop your sense of what a reader expects from a given assignment. 
+Here are the quantitative values associated with each score:
+* Missing or inadequate: 0%
+* Poor: 50%
+* Below expectations: 75%
+* Meets expectations: 85%
+* Exceeds expectations: 95%
+* Excellent: 100%
 
-These scores give you a specific sense of the skills that would be worth your time improving. You can see an example of this in Figure 3:
+Because this scoring system depends on your understanding of my expectations, we will spend a significant amount of class time in the lead-up to major assignments reviewing examples so that you are able to develop your sense of what it means to meet our expectations.
+
+You can see an example of this in Figure 3:
 
 
 Figure 3. One rubric item from the project definition one-pager. 
 
-Conversations
+# Conversation
 The most-used communication skill of any engineer is the ability to contribute substantively in meetings. To nudge you to develop this skill, I expect you to volunteer regularly in full-class and small-group conversations.
 
-Imagine the sorts of contributions you would be likely to make in a meeting: asking questions that challenge the group’s way of thinking about a topic, offering counterarguments that move the conversation in an interesting direction, and prompting colleagues to sophisticate their ideas are among the most valuable contributions you can make in 397 and in the workplace.
+Imagine the contributions you would make in a meeting: 
+* offer a counterargument that gets the group to sophisticate its idea,
+* ask for clarification to make sure that everyone is talking about the same thing,
+* suggest a technique developed elsewhere in the company as a plausible solution to a problem.
 
-Your conversational contributions will be assessed twice this semester.
+These are among the most valuable contributions you can make in 397 and in the workplace.
 
-Peer feedback
+Your conversational contributions will be assessed twice this semester—at the 8-week mark and at the end of the semester. On both occasions, you will meet my expectations if you have made a substantive contribution to 50% or more of our class meetings.
+
+# Peer feedback
 In the end-of-semester self-assessment, students routinely write that peer review was the single most important contributor to their success in this class. Here are just a few—
 
-I thought the feedback from my peers was extremely useful. Reading my report, it seemed perfectly clear; however, my reviewers helped me identify areas that I could improve on that I had overlooked.
-I understand all of the content much more than the audience so the way I organize it may not be the best way to explain to non-technical readers. Many peers have offered suggestions as to what is not explained well enough or needs to be reordered. 
-I thought I had a really solid draft that was almost final version ready. However, based on some peer reviews, I had to rethink how I organized and explained ideas. I think that after the reviews, I had a much more polished product that was a more professional report.
-What I benefited most from was my review of other drafts. I was able to see a spectrum of reports which had both effective and ineffective approaches. The effective methods I adapted into my report, and the ineffective methods that I saw in my own writing I corrected. I spent a lot of time reviewing my classmates' drafts. I think I did so because I gained so much from the process as a whole. This is not to say my classmates’ reviews on my own report were unhelpful. I think they were very useful to help identify weak and strong sections of my draft.
+> I thought the feedback from my peers was extremely useful. Reading my report, it seemed perfectly clear; however, my reviewers helped me identify areas that I could improve on that I had overlooked.
+> I understand all of the content much more than the audience so the way I organize it may not be the best way to explain to non-technical readers. Many peers have offered suggestions as to what is not explained well enough or needs to be reordered. 
+> I thought I had a really solid draft that was almost final version ready. However, based on some peer reviews, I had to rethink how I organized and explained ideas. I think that after the reviews, I had a much more polished product that was a more professional report.
+> What I benefited most from was my review of other drafts. I was able to see a spectrum of reports which had both effective and ineffective approaches. The effective methods I adapted into my report, and the ineffective methods that I saw in my own writing I corrected. I spent a lot of time reviewing my classmates' drafts. I think I did so because I gained so much from the process as a whole. This is not to say my classmates’ reviews on my own report were unhelpful. I think they were very useful to help identify weak and strong sections of my draft.
 
-One of the crucial goals of 397 is to give you strategies for lifelong learning, which means transitioning the authority for your professional development from an instructor like me to a more distributed network of peers working together to develop their skillset. 
+One of the goals of 397 is to give you strategies for lifelong learning, which means transitioning the authority for your professional development from an instructor like me to a more distributed network of peers working together to develop their skillset. 
 
 Peer work models the professional learning environment, and the structured peer review process we use in 397 will give you specific tools you can use to deliver critical, face-threatening feedback to your coworkers. 
 
-Drafts
+# Drafts
 You will submit drafts of most assignments for this class. These aren’t rough drafts but first drafts. 
 
 Drafts are graded by a different standard that the final document: I am looking for a complete product that meets the goals of the assignment and that could be turned in. 

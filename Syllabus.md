@@ -5,28 +5,29 @@ These materials are for __Engineering Professional Development 397: Technical Co
 * Apply best practices in high-stakes genres of professional communication,
 * Adapt your communication style to meet your audience’s needs,
 * Apply a technical reporting process to answer a question relevant to your work,
-* Design a personalized writing process to maximize your writing efficiency, and
+* Optimize your writing process to increase the quality of writing you produce per hour of input, and
 * Create a professional development strategy for continuing your growth as a technical and professional communicator.
 
 # How to read this syllabus
-Plan to spend 30 to 45 minutes reviewing this syllabus. College-age readers [typically read between 200–330 words per minute][1]. 
+Schedule 30 to 45 minutes to review this syllabus. College-age readers [typically read 200–330 words per minute][1]. You should have a full command of course [[policies||Policies]] and know how to find answers to other questions in the syllabus.
 
 The syllabus is organized into these sections:
 1. [[Policies]]
 2. [[Assignments]]
 3. Appendices
-..* [[Comm B|Comm B requirements]]
-..* [[Citation guidelines]]
-..* [[Grammar and style]]
+  * [[Comm B|Comm B requirements]]
+  * [[Citation guidelines]]
+  * [[Grammar and style]]
 
-I encourage you to keep a list of questions as you go along to ask me in our discussion forum.
+I encourage you to keep a list of questions as you review this material. If you see an error or opportunity for clarity, submit a pull request. 
 
-# Specs
-Email: mike.shapiro@wisc.edu
-Office: Mechanical Engineering 2011
-Office hours sign-up sheet
-Sections—
-* MW 8:35–9:50 AM, Engineering Hall 2309
-* MW 10:15–11:30 AM, Engineering Hall 2309
+# Course overview
+__Email__ mike.shapiro@wisc.edu
+__Office__ Mechanical Engineering 2011
+__Office hours__ Sign up here
+__Sections__
+* MW 8:35–9:50 AM (LEC 004), Engineering Hall 2345
+* MW 10:15–11:30 AM (LEC 002), Mechanical Engineering 1163
+* MW 2:30–3:45 PM (LEC 013), Engineering Hall 2345
 
 [1]: https://www.ncbi.nlm.nih.gov/pubmed/21169577
