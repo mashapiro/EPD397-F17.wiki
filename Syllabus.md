@@ -14,6 +14,7 @@ Schedule 30 to 45 minutes to review this syllabus. College-age readers [typicall
 The syllabus is organized into these sections:
 1. [[Policies]]
 2. [[Assignments]]
+  * [[The communication project|Communication project]]
 3. Appendices
   * [[Comm B|Comm B requirements]]
   * [[Citation guidelines]]

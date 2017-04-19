@@ -71,73 +71,15 @@ You will submit drafts of most assignments for this class. These aren’t rough 
 Drafts are graded by a different standard that the final document: I am looking for a complete product that meets the goals of the assignment and that could be turned in. 
 
 Drafts are graded according to a simple rubric:
-Missing or wholly inadequate drafts will earn a 0%.
-Drafts that are substantially incomplete will earn a 50%
-Drafts that are somewhat incomplete will earn a 75%. It’s possible for a draft to hit the word count but still lack critical content and earn this score.
-Drafts that satisfy the minimum specs for the assignment and would not be inappropriate to submit will earn an 85%.
-Drafts that exceed the minimum specs and/or demonstrate work beyond what I expect from a first draft will earn a 95%.
-Highly polished drafts that demonstrate significant care and revision already will earn a 100%.
+* Missing or wholly inadequate drafts will earn a 0%.
+* Drafts that are substantially incomplete will earn a 50%
+* Drafts that are somewhat incomplete will earn a 75%. It’s possible for a draft to hit the word count but still lack critical content and earn this score.
+* Drafts that satisfy the minimum specs for the assignment and would not be inappropriate to submit will earn an 85%.
+* Drafts that exceed the minimum specs and/or demonstrate work beyond what I expect from a first draft will earn a 95%.
+* Highly polished drafts that demonstrate significant care and revision will earn a 100%.
 
 Note that your draft grade has no relationship to the grade you receive on the submission. This bears repeating in an alarming typeface:
 
 YOUR DRAFT GRADE BEARS NO RELATIONSHIP TO THE GRADE YOU RECEIVE ON THE FINAL SUBMISSION.
 
 It is entirely possible to receive an A on your draft while being told that you should delete and rewrite 50% of it. That is not a contradiction: it’s a sign that you got the main idea of the assignment but that your execution of it is not yet meeting our expectations. The reverse is equally possible: a C or even a D on your draft means that you don’t demonstrate an adequate understanding of what your reader needs, but if you reach that understanding—and put in the requisite number of hours—it’s perfectly possible to get an A on your final. I see both of these play out every semester.
-
-The communication project
-Most of the work of this class is filtered through a single project that you will execute over the next fifteen weeks. Its major assignments are summarized in Table 3, but minor assignments that scaffold toward this final work are spaced throughout the semseter.
-
-Table 3. Major project assignments categorized by goal, length, value, source requirements, and due dates.
-Project definition
-Elevator talk
-Report
-Presentation
-Proposal
-In limited space, educate and persuade a non- engineer that an engineering problem merits your time.
-Persuade an audience with a short attention span that you have identified a problem that matters to them.
-Help your reader understand a technical question and the process of answering it.
-Engage, educate, and persuade a mixed audience to follow your analysis of a technical problem.
-Persuade a company or other institution to fund your research or hire you as a consultant.
-~600 words
-3 minutes
-~3,000 words
-10 minutes
-~1,500 words
-5 points
-3 points
-30 points
-12 points
-12 points
-3+ sources, at least 3 of which reach the highest level of credibility
-2+ verbally cited sources, including at least one explanation of methods
-8+ sources, at least 3 of which reach the highest level of credibility
-2+ verbally cited sources, including at least one explanation of methods
-8+ sources, at least 3 of which reach the highest level of credibility
-February 15
-February 27 
-April 2
-April 19
-April 30
-
-What I have observed in past semesters is that every hour you invest in your project in the first eight weeks of the class—especially specifying your goals and reviewing the research—will save you about two hours of work in the last eight weeks.
-
-Your research question
-The most significant chokepoint is the topic of the project. It needs to interest you and relate to your career while still being a good fit for the explanatory tasks of 397.
-
-Here are the requirements for your research question:
-
-It’s relevant to your career. Can you imagine talking about this in an interview?
-It interests you. How will you feel about this topic after spending fifteen weeks talking about it?
-It requires analysis: you can’t answer the question just by listing facts. “How” and “Why” questions, comparisons, assessments, and reviews of relevant research are all good at prompting analysis. 
-It requires explanation and description: you will need to make a subtle concept clear to an audience of non-specialists.
-It asks a question sufficiently subtle to merit two months of your time, your audience’s attention for multiple presentations, and at least 3,000 words in your longest document.
-
-Here are examples of some of the questions students have asked in the past:
-
-The EU outlaws carrageenan in infant formula but the FDA doesn’t. According to a meta-analysis of recent, high-quality research, who is right?
-In 2015, Homeland Security agents got 67 guns and explosives past TSA at major airports. How significant a role did fatigue and prevalence error play in this failure, and what design strategies could mitigate these factors?
-PVC emits hydrochloric acid when burned and leaches lead and tin when exposed to UV light, and yet over 70% of American pipes are made of PVC. What are the barriers to wider use of PEX, a less hazardous alternative?
-Almost 1% of all the electricity produced in the United States is spent keeping datacenters cool. For a new datacenter being built in southern Wisconsin, would it be a better practice to use air cooling, liquid cooling, or phase change cooling?
-Water quality engineers played a key role in switching Flint’s water supply and in failing to recognize its effects on drinking water. What testing and administrative processes played a critical role in this failure? How do the Madison Water Utility’s processes compare?
-
-You’ll see more details about the selection process in the research template, but by far the quickest way to arrive at a strong topic is to meet early this semester with one of your favorite professors. This meeting will give you expert insight into the most lively questions in your field AND it will begin the important work of helping you develop a relationship with a faculty member.
