@@ -54,8 +54,11 @@ Your conversational contributions will be assessed twice this semester—at the 
 In the end-of-semester self-assessment, students routinely write that peer review was the single most important contributor to their success in this class. Here are just a few—
 
 > I thought the feedback from my peers was extremely useful. Reading my report, it seemed perfectly clear; however, my reviewers helped me identify areas that I could improve on that I had overlooked.
+
 > I understand all of the content much more than the audience so the way I organize it may not be the best way to explain to non-technical readers. Many peers have offered suggestions as to what is not explained well enough or needs to be reordered. 
+
 > I thought I had a really solid draft that was almost final version ready. However, based on some peer reviews, I had to rethink how I organized and explained ideas. I think that after the reviews, I had a much more polished product that was a more professional report.
+
 > What I benefited most from was my review of other drafts. I was able to see a spectrum of reports which had both effective and ineffective approaches. The effective methods I adapted into my report, and the ineffective methods that I saw in my own writing I corrected. I spent a lot of time reviewing my classmates' drafts. I think I did so because I gained so much from the process as a whole. This is not to say my classmates’ reviews on my own report were unhelpful. I think they were very useful to help identify weak and strong sections of my draft.
 
 One of the goals of 397 is to give you strategies for lifelong learning, which means transitioning the authority for your professional development from an instructor like me to a more distributed network of peers working together to develop their skillset. 
