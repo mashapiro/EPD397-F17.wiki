@@ -1,18 +1,35 @@
-# Grading
-Assignments are scored out of 100 points, as is your course grade. I use the standard UW–Madison grading scale:
-* A: 93–100
-* AB: 88–92
-* B: 83–87
-* BC: 78–82
-* C: 70–77
-* D: 60–69
-* F: 0–59
+# Grading scale and assignment weights
+Assignments are scored out of 100 points, as is your course grade. 
+
+I use the standard UW–Madison grading scale:
+
+- A: 93–100
+- AB: 88–92
+- B: 83–87
+- BC: 78–82
+- C: 70–77
+- D: 60–69
+- F: 0–59
 
 Here is an overview of assignments and their weights:
 
-Assignment | Synopsis | Length | Date | Weight
------ | ----- | ----- | ----- | ----- 
-Report | Summary | ~3,000 words | May 5 | 30%
+Assignment  | Length | Due | Points
+\------ | ----- | ----- | ----- 
+Project definition | 1 page | YYY | 5
+Elevator talk | 3 minutes | YYY | 5
+How Conversation Works | 1 page | YYY | 5
+Report draft | 3,000 words | YYY | 1
+Report peer feedback | 3 pages | YYY | 4
+Participation: first half | n/a | YYY | 2.5
+Report  | 3,000 words | YYY | 30
+Presentation draft | 10 minutes | YYY | 1
+Presentation peer feedback | 3 pages | YYY | 4
+Presentation | 10 minutes | YYY | 15
+Proposal | 1,500 words | YYY | 15
+Ethics | 1 page | YYY | 5
+Self-assessment | any | YYY | 5
+Participation: second half | n/a | YYY | 2.5
+Review | 1 page | YYY | 3 (extra credit)
 
 I fight to align Moodle’s gradebook with the weights listed above, but this a battle I often lose. Your final grade will be calculated in Excel, using those weights.
 
@@ -21,9 +38,10 @@ Writing courses inhabit a different grading universe than quantitative skills co
 
 Each rubric sums to 100 points, with each section or characteristic of the assignment having a weight. For example, credible sourcing is worth 10% of your report grade, compared to only 5% for formatting and spelling.
 
-For each line item, scores depend on how closely you meet our expectations for upper-division engineering work. My calibration for what I expect emerges from my 13+ years as a writing instructor in which I have graded or tutored ~9,000 papers. Because this is a writing-centered course aimed at pre-professionals, I expect a high level of polish from your work.
+For each line item, scores depend on how closely you meet our expectations for upper-division engineering work. My calibration for what I expect emerges from my 13+ years as a writing instructor in which I have graded or tutored \~9,000 papers. Because this is a writing-centered course aimed at pre-professionals, I expect a high level of polish from your work.
 
 Here are the quantitative values associated with each score:
+
 * Missing or inadequate: 0%
 * Poor: 50%
 * Below expectations: 75%
@@ -42,6 +60,7 @@ Figure 3. One rubric item from the project definition one-pager.
 The most-used communication skill of any engineer is the ability to contribute substantively in meetings. To nudge you to develop this skill, I expect you to volunteer regularly in full-class and small-group conversations.
 
 Imagine the contributions you would make in a meeting: 
+
 * offer a counterargument that gets the group to sophisticate its idea,
 * ask for clarification to make sure that everyone is talking about the same thing,
 * suggest a technique developed elsewhere in the company as a plausible solution to a problem.
@@ -71,6 +90,7 @@ You will submit drafts of most assignments for this class. These aren’t rough 
 Drafts are graded by a different standard that the final document: I am looking for a complete product that meets the goals of the assignment and that could be turned in. 
 
 Drafts are graded according to a simple rubric:
+
 * Missing or wholly inadequate drafts will earn a 0%.
 * Drafts that are substantially incomplete will earn a 50%
 * Drafts that are somewhat incomplete will earn a 75%. It’s possible for a draft to hit the word count but still lack critical content and earn this score.
@@ -78,8 +98,8 @@ Drafts are graded according to a simple rubric:
 * Drafts that exceed the minimum specs and/or demonstrate work beyond what I expect from a first draft will earn a 95%.
 * Highly polished drafts that demonstrate significant care and revision will earn a 100%.
 
-Note that your draft grade has no relationship to the grade you receive on the submission. This bears repeating in an alarming typeface:
+Note that your draft grade has no relationship to the grade you receive on the submission. This bears repeating in bold caps:
 
-YOUR DRAFT GRADE BEARS NO RELATIONSHIP TO THE GRADE YOU RECEIVE ON THE FINAL SUBMISSION.
+__YOUR DRAFT GRADE BEARS NO RELATIONSHIP TO THE GRADE YOU RECEIVE ON THE FINAL SUBMISSION.__
 
-It is entirely possible to receive an A on your draft while being told that you should delete and rewrite 50% of it. That is not a contradiction: it’s a sign that you got the main idea of the assignment but that your execution of it is not yet meeting our expectations. The reverse is equally possible: a C or even a D on your draft means that you don’t demonstrate an adequate understanding of what your reader needs, but if you reach that understanding—and put in the requisite number of hours—it’s perfectly possible to get an A on your final. I see both of these play out every semester.
+It is entirely possible to receive an A on your draft while being told that you should delete and rewrite 50% of it. That is not a contradiction: it’s a sign that you got the main idea of the assignment but that your execution of it is not yet meeting expectations. The reverse is equally possible, though somewhat less common.
